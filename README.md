@@ -1,6 +1,5 @@
 <h1>ExpNo 4 : Implement A* search algorithm for a Graph</h1> 
 
-
 # Date: 03/11/2026
 <H3>Aim:</H3>
 <p>To ImplementA * Search algorithm for a Graph using Python 3.</p>
